@@ -40,3 +40,5 @@ El archivo [SystemPrompt.md](./SystemPrompt.md) tiene las instruciones que debe 
 En la carpeta [Manuales](./Manuales/) se encuantra una manuales creador por mí como ejemplo para alimentar al chatbot. 
 
 En la carptea [imagenes](./imagenes/) hay capturas de pantalla que no he utilizado en la memorias
+
+La nota de este proyecto fue un 9.
